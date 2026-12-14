@@ -10,7 +10,8 @@ html,body{margin:0;height:100%;background:#111;color:#fff;font-family:system-ui,
 canvas{width:min(100vw,calc(100vh*4/3));height:min(100vh,calc(100vw*3/4));image-rendering:pixelated;image-rendering:crisp-edges;outline:none}
 #hud{position:fixed;left:12px;top:10px;font-size:13px;line-height:1.5;text-shadow:0 1px 2px #000;pointer-events:none;white-space:pre}
 #msg{position:fixed;left:50%;top:18%;transform:translateX(-50%);font-size:22px;font-weight:700;text-shadow:0 2px 4px #000;pointer-events:none;opacity:0;transition:opacity .2s}
-#bar{position:fixed;right:10px;top:10px;display:flex;gap:6px}
+#ver{position:fixed;right:10px;top:8px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:#000a;color:#ffe08a;pointer-events:none;z-index:5}
+#bar{position:fixed;right:10px;top:36px;display:flex;gap:6px}
 #bar button{font:inherit;font-size:12px;padding:5px 9px;border:1px solid #fff6;background:#0008;color:#fff;border-radius:6px;cursor:pointer}
 #bar button:hover{background:#000b}
 #start{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;font-size:16px;line-height:1.8}
@@ -20,6 +21,7 @@ canvas{width:min(100vw,calc(100vh*4/3));height:min(100vh,calc(100vw*3/4));image-
 <body>
 <div id="wrap"><canvas id="c" tabindex="0"></canvas></div>
 <div id="hud"></div>
+<div id="ver">v1.1</div>
 <div id="bar"><button id="bSave">파일로 저장</button><button id="bLoad">파일 불러오기</button><button id="bReset">처음부터</button></div>
 <input id="fileIn" type="file" accept=".json,application/json" style="display:none">
 <div id="msg"></div>
